@@ -49,7 +49,7 @@
 </div>
 </section>
 <div class="quick-wrap wrap">
-<form class="quick-form" id="quick-form">
+<form class="quick-form" id="quick-form" netlify>
 <div class="quick-intro"><img class="quick-calendar site-icon" src="assets/icons8/calendar.png" alt="" width="100" height="100"><div><strong>Consultá disponibilidad</strong><small>Organizá tu próxima estadía</small></div></div>
 <label><span class="field-label"><img class="site-icon" src="assets/icons8/calendar.png" alt="" aria-hidden="true" width="100" height="100">Llegada</span><input type="date" name="entrada" required></label>
 <label><span class="field-label"><img class="site-icon" src="assets/icons8/calendar.png" alt="" aria-hidden="true" width="100" height="100">Salida</span><input type="date" name="salida" required></label>
@@ -88,7 +88,7 @@
 <img class="contact-wave" src="assets/svg/wave-services.svg" alt="" aria-hidden="true" width="2000" height="500">
 <div class="wrap contact-layout" data-scroll-content>
 <div class="contact-copy reveal"><h2>Estamos para ayudarte</h2><p>¿Tenés dudas sobre los aparts o cómo organizar tu visita a El Cóndor? Escribinos y te ayudamos a planificarla.</p><a class="contact-method" href="tel:+5492920445938"><span class="method-icon"><img class="site-icon" src="assets/icons8/phone.png" alt="" aria-hidden="true" width="100" height="100"></span><span><small>Teléfono</small><strong>02920 15 445938</strong></span></a><a class="contact-method" href="https://wa.me/5492920445938" target="_blank" rel="noopener"><span class="method-icon"><img class="site-icon" src="assets/icons8/whatsapp.png" alt="" aria-hidden="true" width="100" height="100"></span><span><small>WhatsApp</small><strong>Escribinos directamente</strong></span></a><div class="contact-method"><span class="method-icon"><img class="site-icon" src="assets/icons8/marker.png" alt="" aria-hidden="true" width="100" height="100"></span><span><small>Dirección</small><strong>J. Massini 1465, El Cóndor</strong></span></div></div>
-<div class="form-card reveal"><h3>Envianos un mensaje</h3><form name="contacto" id="contact-form" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="submission">
+<div class="form-card reveal"><h3>Envianos un mensaje</h3><form name="contacto" id="contact-form" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="submission" netlify>
 <input type="hidden" name="form-name" value="contacto"><p hidden><label>No completar<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <div class="field-grid"><label>Nombre y apellido<input name="nombre" placeholder="Tu nombre" required maxlength="100" autocomplete="name"></label><label>Correo electrónico<input type="email" name="email" placeholder="nombre@email.com" required maxlength="150" autocomplete="email"></label></div>
 <label>Teléfono (opcional)<input name="telefono" type="tel" placeholder="Código de área + número" maxlength="35" autocomplete="tel"></label>
@@ -100,7 +100,7 @@
 <section id="reservas" class="section booking-section">
 <div class="wrap booking-layout" data-scroll-content>
 <div class="booking-copy reveal"><h2>El mar te está esperando</h2><p>Contanos cuándo querés venir. Te contactaremos para confirmar disponibilidad, tarifa y condiciones de tu estadía.</p><div class="booking-photo"><img src="assets/panorama.webp" alt="Faro y playa de El Cóndor" loading="lazy"><span>Patagonia costera</span></div></div>
-<div class="form-card booking-form-card reveal"><h3>Solicitud de reserva</h3><p>Seleccioná tus fechas e indicá el apart de tu preferencia.</p><form name="reservas" id="booking-form" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="submission reservation">
+<div class="form-card booking-form-card reveal"><h3>Solicitud de reserva</h3><p>Seleccioná tus fechas e indicá el apart de tu preferencia.</p><form name="reservas" id="booking-form" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="submission reservation" netlify>
 <input type="hidden" name="form-name" value="reservas"><p hidden><label>No completar<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <div class="field-grid"><label>Fecha de llegada<input type="date" name="entrada" required></label><label>Fecha de salida<input type="date" name="salida" required></label></div>
 <div class="field-grid"><label><span class="field-label"><img class="site-icon" src="assets/icons8/conference.png" alt="" aria-hidden="true" width="100" height="100">Huéspedes</span><select name="huespedes" required><option value="1">1 persona</option><option value="2" selected>2 personas</option><option value="3">3 personas</option><option value="4">4 personas</option><option value="5">5 personas</option></select></label><label>Apart<select name="apart" class="apart-select" required><option value="Sin preferencia">Sin preferencia</option></select></label></div>
@@ -131,7 +131,7 @@
 </div>
 <div class="modal-reservation" id="modal-reservation" hidden>
 <h3>Solicitar reserva de <span id="modal-apart-label"></span></h3>
-<form name="reserva-apart" id="modal-form" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="submission reservation">
+<form name="reserva-apart" id="modal-form" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="submission reservation" netlify>
 <input type="hidden" name="form-name" value="reserva-apart"><input type="hidden" name="apart" id="modal-apart"><p hidden><label>No completar<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <div class="field-grid three"><label><span class="field-label"><img class="site-icon" src="assets/icons8/calendar.png" alt="" aria-hidden="true" width="100" height="100">Llegada</span><input type="date" name="entrada" required></label><label><span class="field-label"><img class="site-icon" src="assets/icons8/calendar.png" alt="" aria-hidden="true" width="100" height="100">Salida</span><input type="date" name="salida" required></label><label><span class="field-label"><img class="site-icon" src="assets/icons8/conference.png" alt="" aria-hidden="true" width="100" height="100">Huéspedes</span><select name="huespedes" required></select></label></div>
 <div class="field-grid"><label>Nombre y apellido<input name="nombre" required maxlength="100" autocomplete="name"></label><label>Email<input name="email" type="email" required maxlength="150" autocomplete="email"></label></div>
