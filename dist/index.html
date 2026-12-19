@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Apart Hotel Costa del Faro, Balneario El Cóndor, Río Negro. Conocé nuestros apartamentos y consultá disponibilidad para tu próxima estadía.">
+<meta name="theme-color" content="#55c1bd">
+<title>Costa del Faro | Aparts en El Cóndor, Río Negro</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="preload" as="image" href="assets/hero-fachada.webp">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="coastal.css">
+<script src="data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#home">Saltar al contenido</a>
+<header class="header" id="header">
+<div class="nav-wrap">
+<a class="brand" href="#home" aria-label="Costa del Faro, inicio"><img src="assets/svg/logo-original.svg" alt="Apart Hotel Costa del Faro"><span class="brand-text"><strong>Costa del Faro</strong><small>APART HOTEL · EL CÓNDOR</small></span></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+<button class="menu-scrim" type="button" aria-label="Cerrar menú" tabindex="-1" hidden></button>
+<nav id="navigation" aria-label="Navegación principal">
+<button class="drawer-close" type="button" aria-label="Cerrar menú">×</button>
+<a href="#home" class="active">Home</a><a href="#aparts">Aparts</a><a href="#tarifas">Tarifas</a><a href="#contacto">Contacto</a><a href="#reservas">Reservas</a><a href="#donde-estamos">Dónde estamos</a>
+</nav>
+<a class="btn btn-nav" href="#reservas">Consultar estadía</a>
+</div>
+</header>
+<main>
+<section id="home" class="hero">
+<div class="hero-slides" aria-hidden="true">
+  <img class="hero-slide slide-fachada is-active" src="assets/hero-fachada.webp" alt="" data-title="Apart Hotel Costa del Faro" data-subtitle="El Cóndor · Río Negro" decoding="async" fetchpriority="high">
+  <img class="hero-slide slide-faro" src="assets/faro.webp" alt="" data-title="Faro Río Negro" data-subtitle="Balneario El Cóndor" decoding="async" fetchpriority="low">
+  <img class="hero-slide slide-playa" src="assets/hero-playa.webp" alt="" data-title="Costa de El Cóndor" data-subtitle="Playas y restingas" decoding="async" fetchpriority="low">
+  <img class="hero-slide slide-acantilado" src="assets/hero-acantilado.webp" alt="" data-title="Acantilados del Cóndor" data-subtitle="Colonia de loros barranqueros" decoding="async" fetchpriority="low">
+  <img class="hero-slide slide-atardecer" src="assets/hero-atardecer.webp" alt="" data-title="Atardecer en la costa" data-subtitle="Balneario El Cóndor" decoding="async" fetchpriority="low">
+</div>
+<div class="hero-overlay"></div>
+<img class="hero-wave" src="assets/svg/wave-home.svg" alt="" aria-hidden="true" width="2000" height="500">
+<div class="hero-inner wrap">
+<div class="hero-copy">
+<p class="eyebrow hero-eyebrow"><span class="line"></span> El Cóndor · Patagonia Argentina</p>
+<h1>Tu refugio frente al mar</h1>
+<p>Descubrí El Cóndor y disfrutá de una estadía junto al mar, con la comodidad de nuestros aparts.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#aparts">Explorar aparts</a><a class="btn btn-ghost" href="#reservas">Planificar mi estadía</a></div>
+</div>
+<div class="hero-location"><span class="pin-icon" aria-hidden="true"><img class="site-icon" src="assets/icons8/marker.png" alt="" aria-hidden="true" width="100" height="100"></span><span><span id="hero-photo-title">Apart Hotel Costa del Faro</span><br><small id="hero-photo-subtitle">El Cóndor · Río Negro</small></span></div>
+<div class="hero-slider-controls" hidden role="group" aria-label="Control de fotografías del inicio"><div class="hero-dots"><button class="hero-dot is-active" type="button" data-hero-index="0" aria-label="Ver fotografía: Apart Hotel Costa del Faro" aria-pressed="true"><span aria-hidden="true"></span></button><button class="hero-dot" type="button" data-hero-index="1" aria-label="Ver fotografía: Faro Río Negro" aria-pressed="false"><span aria-hidden="true"></span></button><button class="hero-dot" type="button" data-hero-index="2" aria-label="Ver fotografía: Costa de El Cóndor" aria-pressed="false"><span aria-hidden="true"></span></button><button class="hero-dot" type="button" data-hero-index="3" aria-label="Ver fotografía: Acantilados del Cóndor" aria-pressed="false"><span aria-hidden="true"></span></button><button class="hero-dot" type="button" data-hero-index="4" aria-label="Ver fotografía: Atardecer en la costa" aria-pressed="false"><span aria-hidden="true"></span></button></div><button class="hero-toggle" type="button" aria-label="Pausar presentación" title="Pausar presentación"><span class="hero-toggle-symbol" aria-hidden="true">Ⅱ</span></button></div>
+</div>
+</section>
+<div class="quick-wrap wrap">
+<form class="quick-form" id="quick-form">
+<div class="quick-intro"><img class="quick-calendar site-icon" src="assets/icons8/calendar.png" alt="" width="100" height="100"><div><strong>Consultá disponibilidad</strong><small>Organizá tu próxima estadía</small></div></div>
+<label><span class="field-label"><img class="site-icon" src="assets/icons8/calendar.png" alt="" aria-hidden="true" width="100" height="100">Llegada</span><input type="date" name="entrada" required></label>
+<label><span class="field-label"><img class="site-icon" src="assets/icons8/calendar.png" alt="" aria-hidden="true" width="100" height="100">Salida</span><input type="date" name="salida" required></label>
+<label><span class="field-label"><img class="site-icon" src="assets/icons8/conference.png" alt="" aria-hidden="true" width="100" height="100">Huéspedes</span><select name="huespedes"><option value="2">2 personas</option><option value="1">1 persona</option><option value="3">3 personas</option><option value="4">4 personas</option><option value="5">5 personas</option></select></label>
+<button class="btn btn-dark" type="submit">Consultar disponibilidad</button>
+</form>
+</div>
+<section id="aparts" class="section aparts-section">
+<div class="wrap" data-scroll-content>
+<div class="section-top reveal"><div><h2>Nuestros aparts</h2></div><p>Desde una escapada en pareja hasta unas vacaciones en familia, elegí el apart que más se ajuste a tu estadía.</p></div>
+<div class="filters reveal" role="group" aria-label="Filtrar por capacidad"><button class="filter selected" data-filter="all">Todos los aparts</button><button class="filter" data-filter="2">Hasta 2</button><button class="filter" data-filter="3">Hasta 3</button><button class="filter" data-filter="4">Hasta 4</button><button class="filter" data-filter="5">Hasta 5</button><button class="filter" data-filter="accessible">Adaptado</button></div>
+<div class="apart-grid" id="apart-grid"></div>
+<noscript><p>Activá JavaScript para explorar el catálogo y las galerías. También podés solicitar información por teléfono.</p></noscript>
+<div class="amenities-heading reveal"><h3>Servicios y equipamiento</h3></div>
+<div class="amenities reveal">
+<div><span class="amenity-icon"><img class="site-icon" src="assets/icons8/wifi.png" alt="" aria-hidden="true" width="100" height="100"></span><strong>Wi-Fi libre</strong><small>Durante tu estadía</small></div>
+<div><span class="amenity-icon"><img class="site-icon" src="assets/icons8/coffee.png" alt="" aria-hidden="true" width="100" height="100"></span><strong>Desayuno seco</strong><small>En tu habitación</small></div>
+<div><span class="amenity-icon"><img class="site-icon" src="assets/icons8/kitchen.png" alt="" aria-hidden="true" width="100" height="100"></span><strong>Kitchenette</strong><small>Para sentirte como en casa</small></div>
+<div><span class="amenity-icon"><img class="site-icon" src="assets/icons8/broom.png" alt="" aria-hidden="true" width="100" height="100"></span><strong>Limpieza</strong><small>Servicio incluido</small></div>
+<div><span class="amenity-icon"><img class="site-icon" src="assets/icons8/parking.png" alt="" aria-hidden="true" width="100" height="100"></span><strong>Estacionamiento</strong><small>Según la unidad</small></div>
+</div>
+</div>
+</section>
+<section id="tarifas" class="section rates-section">
+<div class="section-wave" aria-hidden="true"><img src="assets/svg/wave-gallery.svg" alt="" width="2000" height="500"></div>
+<div class="wrap rates-layout" data-scroll-content>
+<div class="rates-copy reveal"><h2>Tarifas para tu estadía</h2><p>Consultanos por las tarifas vigentes de acuerdo con tus fechas, la cantidad de huéspedes y el tipo de alojamiento elegido.</p><a class="btn btn-primary" href="#reservas">Solicitar cotización</a><small>Disponibilidad y precio sujetos a confirmación.</small></div>
+<div class="rate-card reveal">
+<div class="rate-head"><span>Alojamiento</span><span>Por noche</span></div>
+<div id="rate-list"></div>
+<p class="rate-note">Los valores se confirman al recibir tu consulta.</p>
+</div>
+</div>
+</section>
+<section id="contacto" class="section contact-section">
+<img class="contact-wave" src="assets/svg/wave-services.svg" alt="" aria-hidden="true" width="2000" height="500">
+<div class="wrap contact-layout" data-scroll-content>
+<div class="contact-copy reveal"><h2>Estamos para ayudarte</h2><p>¿Tenés dudas sobre los aparts o cómo organizar tu visita a El Cóndor? Escribinos y te ayudamos a planificarla.</p><a class="contact-method" href="tel:+5492920445938"><span class="method-icon"><img class="site-icon" src="assets/icons8/phone.png" alt="" aria-hidden="true" width="100" height="100"></span><span><small>Teléfono</small><strong>02920 15 445938</strong></span></a><a class="contact-method" href="https://wa.me/5492920445938" target="_blank" rel="noopener"><span class="method-icon"><img class="site-icon" src="assets/icons8/whatsapp.png" alt="" aria-hidden="true" width="100" height="100"></span><span><small>WhatsApp</small><strong>Escribinos directamente</strong></span></a><div class="contact-method"><span class="method-icon"><img class="site-icon" src="assets/icons8/marker.png" alt="" aria-hidden="true" width="100" height="100"></span><span><small>Dirección</small><strong>J. Massini 1465, El Cóndor</strong></span></div></div>
+<div class="form-card reveal"><h3>Envianos un mensaje</h3><form name="contacto" id="contact-form" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="submission">
+<input type="hidden" name="form-name" value="contacto"><p hidden><label>No completar<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<div class="field-grid"><label>Nombre y apellido<input name="nombre" placeholder="Tu nombre" required maxlength="100" autocomplete="name"></label><label>Correo electrónico<input type="email" name="email" placeholder="nombre@email.com" required maxlength="150" autocomplete="email"></label></div>
+<label>Teléfono (opcional)<input name="telefono" type="tel" placeholder="Código de área + número" maxlength="35" autocomplete="tel"></label>
+<label>Mensaje<textarea name="mensaje" rows="4" placeholder="¿En qué podemos ayudarte?" required maxlength="1500"></textarea></label>
+<button class="btn btn-dark full" type="submit"><img class="site-icon" src="assets/icons8/sent.png" alt="" aria-hidden="true" width="100" height="100">Enviar consulta</button><p class="form-status" role="status" aria-live="polite"></p><small class="fine-print">Utilizaremos tus datos para responder a esta consulta.</small>
+</form></div>
+</div>
+</section>
+<section id="reservas" class="section booking-section">
+<div class="wrap booking-layout" data-scroll-content>
+<div class="booking-copy reveal"><h2>El mar te está esperando</h2><p>Contanos cuándo querés venir. Te contactaremos para confirmar disponibilidad, tarifa y condiciones de tu estadía.</p><div class="booking-photo"><img src="assets/panorama.webp" alt="Faro y playa de El Cóndor" loading="lazy"><span>Patagonia costera</span></div></div>
+<div class="form-card booking-form-card reveal"><h3>Solicitud de reserva</h3><p>Seleccioná tus fechas e indicá el apart de tu preferencia.</p><form name="reservas" id="booking-form" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="submission reservation">
+<input type="hidden" name="form-name" value="reservas"><p hidden><label>No completar<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<div class="field-grid"><label>Fecha de llegada<input type="date" name="entrada" required></label><label>Fecha de salida<input type="date" name="salida" required></label></div>
+<div class="field-grid"><label><span class="field-label"><img class="site-icon" src="assets/icons8/conference.png" alt="" aria-hidden="true" width="100" height="100">Huéspedes</span><select name="huespedes" required><option value="1">1 persona</option><option value="2" selected>2 personas</option><option value="3">3 personas</option><option value="4">4 personas</option><option value="5">5 personas</option></select></label><label>Apart<select name="apart" class="apart-select" required><option value="Sin preferencia">Sin preferencia</option></select></label></div>
+<div class="field-grid"><label>Nombre y apellido<input name="nombre" required placeholder="Tu nombre" maxlength="100" autocomplete="name"></label><label>Correo electrónico<input type="email" name="email" required placeholder="nombre@email.com" maxlength="150" autocomplete="email"></label></div>
+<label>Teléfono<input name="telefono" type="tel" required placeholder="Código de área + número" maxlength="35" autocomplete="tel"></label>
+<label>Comentarios (opcional)<textarea name="mensaje" rows="2" placeholder="Contanos si tenés algún requerimiento especial" maxlength="1500"></textarea></label>
+<div class="booking-summary" aria-live="polite">Elegí las fechas para calcular las noches.</div>
+<button type="submit" class="btn btn-dark full"><img class="site-icon" src="assets/icons8/calendar.png" alt="" aria-hidden="true" width="100" height="100">Solicitar reserva</button><p class="form-status" role="status" aria-live="polite"></p><small class="fine-print">La solicitud no constituye una reserva confirmada. Utilizaremos tus datos para responderte.</small>
+</form></div>
+</div>
+</section>
+<section id="donde-estamos" class="section location-section">
+<img class="location-wave" src="assets/svg/wave-contact.svg" alt="" aria-hidden="true" width="2000" height="280">
+<div class="wrap" data-scroll-content><div class="section-top reveal"><div><h2>Dónde estamos</h2></div><p>Nos encontrás en el Balneario El Cóndor, a unos 30 km de Viedma. Un destino ideal para descubrir playas, acantilados y paisajes únicos.</p></div>
+<div class="location-layout reveal"><div class="location-details"><p class="eyebrow">COSTA DEL FARO</p><h3>J. Massini 1465</h3><p>Balneario El Cóndor<br>Río Negro, Argentina</p><a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=J.+Massini+1465,+El+C%C3%B3ndor,+R%C3%ADo+Negro,+Argentina" target="_blank" rel="noopener"><img class="site-icon" src="assets/icons8/map-marker.png" alt="" aria-hidden="true" width="100" height="100">Cómo llegar</a></div><iframe title="Ubicación de Costa del Faro en Google Maps" src="https://www.google.com/maps?q=J.+Massini+1465,+Balneario+El+Condor,+R%C3%ADo+Negro,+Argentina&z=15&hl=es&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+<div class="explore-heading reveal"><h3>Viví la costa patagónica</h3><p>Descubrí qué hacer durante tu visita.</p></div>
+<div class="explore-grid reveal"><article><img src="assets/loros.webp" alt="Loros barranqueros en los acantilados" loading="lazy"><div><h4>Loros barranqueros</h4><p>Observá la colonia de estos habitantes de los acantilados.</p></div></article><article><img src="assets/faro.webp" alt="Faro Río Negro" loading="lazy"><div><h4>Faro Río Negro</h4><p>Una visita histórica con vistas al paisaje costero.</p></div></article><article><img src="assets/kite.webp" alt="Deportes de viento" loading="lazy"><div><h4>Deportes de viento</h4><p>Un lugar para los amantes del kitesurf y el aire libre.</p></div></article><article><img src="assets/lobos.webp" alt="Lobos marinos en Punta Bermeja" loading="lazy"><div><h4>Punta Bermeja</h4><p>Conocé la fauna marina y las reservas naturales.</p></div></article></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><a class="footer-brand" href="#home" aria-label="Costa del Faro, inicio"><img src="assets/svg/logo-original.svg" alt="Apart Hotel Costa del Faro" width="753" height="462"></a><p>J. Massini 1465 · Río Negro, Argentina<br><a href="tel:+5492920445938">02920 15 445938</a></p><p>© <span id="year">2026</span> Costa del Faro · <a href="creditos.html">Créditos fotográficos</a> · <a href="https://icons8.com/" target="_blank" rel="noopener">Iconos de Icons8</a></p><a href="#home" class="back-top" aria-label="Volver al inicio"><img class="site-icon" src="assets/icons8/up.png" alt="" aria-hidden="true" width="100" height="100"></a></div></footer>
+<dialog id="apart-dialog" class="apart-dialog" aria-labelledby="modal-title">
+<div class="modal-header"><span>CONOCÉ NUESTROS APARTS</span><button class="icon-button" id="modal-close" aria-label="Cerrar detalles">×</button></div>
+<div class="modal-nav"><button class="text-button" id="prev-apart" type="button">‹ Apart anterior</button><span id="modal-count" aria-live="polite"></span><button class="text-button" id="next-apart" type="button">Siguiente apart ›</button></div>
+<div class="modal-content">
+<div class="modal-gallery"><div class="gallery-main"><img id="modal-image" alt=""><button class="gallery-arrow left" id="prev-photo" aria-label="Foto anterior">‹</button><button class="gallery-arrow right" id="next-photo" aria-label="Foto siguiente">›</button><span id="photo-count"></span></div><div class="thumbnails" id="thumbnails" aria-label="Fotos del apart"></div></div>
+<div class="modal-description"><p id="modal-type" class="eyebrow"></p><h2 id="modal-title"></h2><p id="modal-description"></p><div id="modal-specs" class="modal-specs"></div><h3>Equipamiento y servicios</h3><ul id="modal-features"></ul><div class="modal-rate"><span>Tarifa por noche</span><strong id="modal-rate"></strong></div><button class="btn btn-dark full" id="modal-book" type="button">Consultar este apart</button></div>
+</div>
+<div class="modal-reservation" id="modal-reservation" hidden>
+<h3>Solicitar reserva de <span id="modal-apart-label"></span></h3>
+<form name="reserva-apart" id="modal-form" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="submission reservation">
+<input type="hidden" name="form-name" value="reserva-apart"><input type="hidden" name="apart" id="modal-apart"><p hidden><label>No completar<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<div class="field-grid three"><label><span class="field-label"><img class="site-icon" src="assets/icons8/calendar.png" alt="" aria-hidden="true" width="100" height="100">Llegada</span><input type="date" name="entrada" required></label><label><span class="field-label"><img class="site-icon" src="assets/icons8/calendar.png" alt="" aria-hidden="true" width="100" height="100">Salida</span><input type="date" name="salida" required></label><label><span class="field-label"><img class="site-icon" src="assets/icons8/conference.png" alt="" aria-hidden="true" width="100" height="100">Huéspedes</span><select name="huespedes" required></select></label></div>
+<div class="field-grid"><label>Nombre y apellido<input name="nombre" required maxlength="100" autocomplete="name"></label><label>Email<input name="email" type="email" required maxlength="150" autocomplete="email"></label></div>
+<label>Teléfono<input name="telefono" type="tel" required maxlength="35" autocomplete="tel"></label><label>Comentarios (opcional)<textarea name="mensaje" rows="2" maxlength="1500"></textarea></label><div class="booking-summary"></div><button class="btn btn-dark full" type="submit"><img class="site-icon" src="assets/icons8/sent.png" alt="" aria-hidden="true" width="100" height="100">Enviar solicitud</button><p class="form-status" role="status" aria-live="polite"></p><small class="fine-print">La reserva queda pendiente de confirmación.</small>
+</form></div>
+</dialog>
+</body>
+</html>
