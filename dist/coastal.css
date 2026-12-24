@@ -23,6 +23,12 @@
   font-weight: 600 900;
   font-display: swap;
 }
+@font-face {
+  font-family: Aventure;
+  src: url("assets/fonts/AdventuresUnlimited-ScriptRg.ttf") format("truetype");
+  font-weight: 600 900;
+  font-display: swap;
+}
 :root {
   --ink: #244343;
   --ink-deep: #284c4a;
@@ -36,6 +42,7 @@
   --burgundy-hover: #59312f;
   --line: #d9e4e0;
   --serif: Caveat, "Segoe Print", cursive;
+  --title: Aventure, "Segoe Print", cursive;
   --sans: "DM Sans", system-ui, sans-serif;
   --shadow: 0 10px 35px #1d4e4910;
   --header: 78px;
@@ -168,7 +175,7 @@ body {
   display: none;
 }
 .hero h1 {
-  font: 400 clamp(58px, 6.7vw, 94px)/0.99 var(--serif);
+  font: 400 clamp(58px, 6.7vw, 94px)/0.99 var(--title);
   letter-spacing: -0.026em;
   margin: 0 0 14px;
 }
