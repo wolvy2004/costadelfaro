@@ -1,11 +1,120 @@
 /* Catálogo editable. Precio null = consultar; configurar en ARS por noche cuando se confirmen las tarifas. */
 const APARTS = [
- {id:'dos',name:'Monoambiente',capacity:2,view:'Vista interna',rooms:'Monoambiente',floor:'',price:null,photos:[4,3,5,7,1,2,6],description:'Una opción íntima y confortable para dos personas, con un espacio integrado y kitchenette equipada.',extra:['Sommier matrimonial']},
- {id:'tres',name:'Apart para 3',capacity:3,view:'Vista interna',rooms:'1 habitación y estar',floor:'Primer piso',price:null,photos:[3,2,5,4,1,6],description:'Un dormitorio y una sala de estar para disfrutar de una escapada en familia o entre amigos.',extra:['Sommier de 200 × 200 cm','Sommier individual']},
- {id:'standard',name:'Estándar',capacity:4,view:'Vista al mar',rooms:'2 habitaciones',floor:'',price:null,photos:[7,5,8,6,2,3,4,1,9],description:'Dos habitaciones, una de ellas con vista al mar. Una alternativa práctica para alojarse en familia.',extra:['Sommier de 140 × 190 cm','Dos sommiers individuales']},
- {id:'superior',name:'Superior',capacity:4,view:'Vista al mar',rooms:'2 habitaciones',floor:'Primer piso',price:null,photos:[5,10,9,1,2,4,6,7,11,3,8],description:'Dos habitaciones en el primer piso, una con vista al mar, y mayor comodidad para tu estadía.',extra:['Sommier de 200 × 200 cm','Dos sommiers individuales','Bañera','Dos televisores LED']},
- {id:'suite',name:'Suite',capacity:4,view:'Vista al mar',rooms:'1 habitación',floor:'Primer piso',price:null,photos:[7,8,4,10,6,3,1,9,2,5],description:'Una suite en el primer piso con una excelente vista al mar, ideal para compartir el paisaje costero.',extra:['Sommier de 200 × 200 cm','Dos sommiers individuales','Bañera','Televisor LED de 42 pulgadas']},
- {id:'adaptado',name:'Apart adaptado',capacity:4,view:'Vista al mar',rooms:'2 habitaciones',floor:'',accessible:true,price:null,photos:[4,5,1,3,7,8,9,10,11,2,6],description:'Alojamiento acondicionado para usuarios de silla de ruedas, con dos habitaciones, una con vista al mar. Consultanos por los requerimientos específicos de accesibilidad.',extra:['Baño acondicionado']},
- {id:'loft',name:'Loft',capacity:5,view:'Vista al mar',rooms:'Monoambiente con entrepiso',floor:'',price:null,photos:[6,9,7,1,10,3,2,5,4,8],description:'Un loft con entrepiso y vista al mar, pensado para grupos y familias de hasta cinco personas.',extra:['Sommier de 140 × 190 cm','Tres sommiers individuales','Bañera']}
+  {
+    id: "dos",
+    name: "Monoambiente",
+    capacity: 2,
+    view: "Vista interna",
+    rooms: "Monoambiente",
+    floor: "",
+    price: null,
+    photos: [1, 2, 3, 4, 5],
+    description:
+      "Una opción íntima y confortable para dos personas, con un espacio integrado y kitchenette equipada.",
+    extra: ["Sommier matrimonial"],
+  },
+  {
+    id: "doble",
+    name: "Doble",
+    capacity: 2,
+    view: "Vista interna",
+    rooms: "Doble",
+    floor: "Primer piso",
+    price: null,
+    photos: [1, 2, 3, 4, 5],
+    description:
+      "Una opción íntima y confortable para dos personas, con un espacio integrado y kitchenette equipada.",
+    extra: ["Sommier matrimonial"],
+  },
+
+  {
+    id: "standard",
+    name: "Estándar",
+    capacity: 4,
+    view: "Vista al mar",
+    rooms: "2 habitaciones",
+    floor: "",
+    price: null,
+    photos: [1, 2, 3, 4, 5, 6],
+    description:
+      "Dos habitaciones, una de ellas con vista al mar. Una alternativa práctica para alojarse en familia.",
+    extra: ["Sommier de 140 × 190 cm", "Dos sommiers individuales"],
+  },
+  {
+    id: "superior",
+    name: "Superior",
+    capacity: 4,
+    view: "Vista al mar",
+    rooms: "2 habitaciones",
+    floor: "Primer piso",
+    price: null,
+    photos: [5, 10, 9, 1, 2, 4, 6, 7, 11, 3, 8],
+    description:
+      "Dos habitaciones en el primer piso, una con vista al mar, y mayor comodidad para tu estadía.",
+    extra: [
+      "Sommier de 200 × 200 cm",
+      "Dos sommiers individuales",
+      "Bañera",
+      "Dos televisores LED",
+    ],
+  },
+  {
+    id: "suite",
+    name: "Suite",
+    capacity: 4,
+    view: "Vista al mar",
+    rooms: "1 habitación",
+    floor: "Primer piso",
+    price: null,
+    photos: [1, 2, 3, 4, 5, 6, 7],
+    description:
+      "Una suite en el primer piso con una excelente vista al mar, ideal para compartir el paisaje costero.",
+    extra: [
+      "Sommier de 200 × 200 cm",
+      "Dos sommiers individuales",
+      "Bañera",
+      "Televisor LED de 42 pulgadas",
+    ],
+  },
+  {
+    id: "adaptado",
+    name: "Apart adaptado",
+    capacity: 4,
+    view: "Vista al mar",
+    rooms: "2 habitaciones",
+    floor: "",
+    accessible: true,
+    price: null,
+    photos: [4, 5, 1, 3, 7, 8, 9, 10, 11, 2, 6],
+    description:
+      "Alojamiento acondicionado para usuarios de silla de ruedas, con dos habitaciones, una con vista al mar. Consultanos por los requerimientos específicos de accesibilidad.",
+    extra: ["Baño acondicionado"],
+  },
+  {
+    id: "loft",
+    name: "Loft",
+    capacity: 5,
+    view: "Vista al mar",
+    rooms: "Monoambiente con entrepiso",
+    floor: "",
+    price: null,
+    photos: [1, 2, 3, 4, 5, 6, 7],
+    description:
+      "Un loft con entrepiso y vista al mar, pensado para grupos y familias de hasta cinco personas.",
+    extra: ["Sommier de 140 × 190 cm", "Tres sommiers individuales", "Bañera"],
+  },
 ];
-const COMMON_FEATURES=['Kitchenette con anafe, microondas y frigobar','Ropa blanca y vajilla básica','Aire acondicionado y TV satelital','Wi-Fi y servicio de limpieza','Desayuno seco en la habitación','Caja de seguridad y secador de cabello','Estacionamiento según disponibilidad de la unidad'];
+const COMMON_FEATURES = [
+  "Ropa blanca",
+  "Vajilla básica",
+  "Aire acondicionado ",
+  "Kitchenette con anafe, frigobar y microondas ",
+  "Caja de seguridad ",
+  "Secador de cabello",
+  "Televisor LED de 32 pulgadas",
+  "Wifi",
+  "Servicio de limpieza y recambio de blanco cada 3 días",
+  "Desayuno seco en la habitación: sobres de infusiones, tostadas de paquete, manteca y mermelada.",
+  "Estacionamiento semicubierto en la parte interna del apart que no da a la calle, o en la puerta de la unidad según corresponda.",
+  "DirecTV con costo adicional ",
+];

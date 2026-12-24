@@ -23,12 +23,6 @@
   font-weight: 600 900;
   font-display: swap;
 }
-@font-face {
-  font-family: "Adventures";
-  src: url("assets/fonts/AdventuresUnlimited-ScriptRg.ttf") format("truetype");
-  font-weight: 400 500 900;
-  font-display: swap;
-}
 :root {
   --ink: #244343;
   --ink-deep: #284c4a;
@@ -42,7 +36,6 @@
   --burgundy-hover: #59312f;
   --line: #d9e4e0;
   --serif: Caveat, "Segoe Print", cursive;
-  --title: "Adventures", cursive;
   --sans: "DM Sans", system-ui, sans-serif;
   --shadow: 0 10px 35px #1d4e4910;
   --header: 78px;
@@ -175,7 +168,7 @@ body {
   display: none;
 }
 .hero h1 {
-  font: 400 clamp(58px, 6.7vw, 94px)/0.99 var(--title);
+  font: 400 clamp(58px, 6.7vw, 94px)/0.99 var(--serif);
   letter-spacing: -0.026em;
   margin: 0 0 14px;
 }
@@ -449,7 +442,7 @@ h3 {
 }
 .amenities {
   margin-top: 18px;
-  padding: 27px 20px;
+  padding: 20px 15px;
   background: white;
   border: 1px solid #e0e9e5;
   border-radius: 8px;
@@ -460,13 +453,43 @@ h3 {
 }
 .amenity-icon {
   background: #e5f5f3;
-  width: 54px;
-  height: 54px;
+  width: 40px;
+  height: 40px;
 }
 .amenity-icon .site-icon {
   width: 29px;
   height: 29px;
   opacity: 0.78;
+}
+.checkin-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  background: white;
+  border: 1px solid #e0e9e5;
+  border-radius: 8px;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #3f5e5a;
+}
+.check-icon {
+  color: var(--turquoise-deep);
+  margin: 10px;
+  border-radius: 50%;
+}
+.check-icon img {
+  background: #e5f5f3;
+  width: 60px;
+  height: 60px;
+  color: var(--turquoise-deep);
+  margin: 0;
+  padding: 10px;
+}
+.checkin-info p {
+  margin: 0;
+  padding: 10px 0;
 }
 .rates-section {
   background: #dff4f0;

@@ -10,7 +10,6 @@
   --white: #fff;
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", system-ui, sans-serif;
-  --title: "Adventures", cursive;
   --header: 82px;
   --shadow: 0 12px 40px #173b4611;
 }
@@ -258,7 +257,7 @@ textarea:focus-visible {
   height: 1px;
 }
 .hero h1 {
-  font-family: var(--title);
+  font-family: var(--serif);
   font-weight: 400;
   font-size: clamp(66px, 7.3vw, 104px);
   line-height: 1.02;
